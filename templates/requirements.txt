@@ -1,6 +1,0 @@
-manage.py
-requirements.txt
-your_project/
-    settings.py
-    urls.py
-    wsgi.py
